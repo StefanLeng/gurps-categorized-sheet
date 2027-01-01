@@ -10,15 +10,15 @@
             </div>
             <nav class='slcs-sheet-tabs slcs-main-tabs' data-group='primary-tabs'>
                 <li class='slcs-workspace-link' hidden><a class='tab-item' data-tab='workspace'>Workspace</a></li>
-                <li><a class='tab-item' data-tab='combat'>{{i18nFallback  'GURPS-cat-sheet.combatTab' 'Combat'}}</a></li>
-                <li><a class='tab-item' data-tab='exploration'>{{i18nFallback  'GURPS-cat-sheet.explorationTab' 'Exploration & Stealth'}}</a></li>
-                <li><a class='tab-item' data-tab='social'>{{i18nFallback  'GURPS-cat-sheet.socialTab' 'Social'}}</a></li>
-                <li><a class='tab-item' data-tab='technical'>{{i18nFallback  'GURPS-cat-sheet.technicalTab' 'Technical & Research'}}</a></li>
-                <li><a class='tab-item' data-tab='powers'>{{i18nFallback  'GURPS-cat-sheet.powersTab' 'Powers & Magic'}}</a></li>
-                <li><a class='tab-item' data-tab='others'>{{i18nFallback  'GURPS-cat-sheet.othersTab' 'Others'}}</a></li>
-                <li><a class='tab-item' data-tab='equipment'>{{i18nFallback  'GURPS-cat-sheet.equipmentTab' 'Equipment'}}</a></li>
-                <li><a class='tab-item' data-tab='all'>{{i18nFallback  'GURPS-cat-sheet.all' 'All'}}</a></li>
-                <li><a class='tab-item' data-tab='fav'>{{i18nFallback  'GURPS-cat-sheet.fav' 'Favs.'}}</a></li>
+                <li><a class='tab-item' data-tab='combat'>{{localize-if  'GURPS-cat-sheet.combatTab' default='Combat'}}</a></li>
+                <li><a class='tab-item' data-tab='exploration'>{{localize-if  'GURPS-cat-sheet.explorationTab' default='Exploration & Stealth'}}</a></li>
+                <li><a class='tab-item' data-tab='social'>{{localize-if  'GURPS-cat-sheet.socialTab' default='Social'}}</a></li>
+                <li><a class='tab-item' data-tab='technical'>{{localize-if  'GURPS-cat-sheet.technicalTab' default='Technical & Research'}}</a></li>
+                <li><a class='tab-item' data-tab='powers'>{{localize-if  'GURPS-cat-sheet.powersTab' default='Powers & Magic'}}</a></li>
+                <li><a class='tab-item' data-tab='others'>{{localize-if  'GURPS-cat-sheet.othersTab' default='Others'}}</a></li>
+                <li><a class='tab-item' data-tab='equipment'>{{localize-if  'GURPS-cat-sheet.equipmentTab' default='Equipment'}}</a></li>
+                <li><a class='tab-item' data-tab='all'>{{localize-if  'GURPS-cat-sheet.all' default='All'}}</a></li>
+                <li><a class='tab-item' data-tab='fav'>{{localize-if  'GURPS-cat-sheet.fav' default='Favs.'}}</a></li>
             </nav>
             <div class="slcs-main">
                 <div class="tab" data-tab="workspace" data-group="primary-tabs"><div class="slcs-workspace"></div></div>
@@ -31,12 +31,12 @@
                         </div>
                         <div class ='slcs-col slcs-col2'>
                             <nav class='slcs-sheet-tabs slcs-combat-tabs' data-group='combat-tabs'>
-                                <li><a class='tab-item' data-tab='melee'>{{i18nFallback  'GURPS-cat-sheet.meleeTab' 'Melee'}}</a></li>
-                                <li><a class='tab-item' data-tab='ranged'>{{i18nFallback  'GURPS-cat-sheet.rangedTab' 'Ranged'}}</a></li>
-                                <li><a class='tab-item' data-tab='defenses'>{{i18nFallback  'GURPS-cat-sheet.defensesTab' 'Defenses'}}</a></li>                            
-                                <li><a class='tab-item' data-tab='criticals'>{{i18nFallback  'GURPS-cat-sheet.defensesTab' 'Criticals'}}</a></li>
+                                <li><a class='tab-item' data-tab='melee'>{{localize-if  'GURPS-cat-sheet.meleeTab' default='Melee'}}</a></li>
+                                <li><a class='tab-item' data-tab='ranged'>{{localize-if  'GURPS-cat-sheet.rangedTab' default='Ranged'}}</a></li>
+                                <li><a class='tab-item' data-tab='defenses'>{{localize-if  'GURPS-cat-sheet.defensesTab' default='Defenses'}}</a></li>                            
+                                <li><a class='tab-item' data-tab='criticals'>{{localize-if  'GURPS-cat-sheet.criticalsTab' default='Criticals'}}</a></li>
                                 {{#if (notEmpty system.additionalresources.tracker)}}                            
-                                    <li><a class='tab-item' data-tab='resources'>{{i18nFallback  'GURPS-cat-sheet.resourcesTab' 'Resources'}}</a></li>
+                                    <li><a class='tab-item' data-tab='resources'>{{localize-if  'GURPS-cat-sheet.resourcesTab' default='Resources'}}</a></li>
                                 {{/if}}                       
                             </nav>
                             <div class="slcs-combatContent">
