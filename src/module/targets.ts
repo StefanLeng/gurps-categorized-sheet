@@ -17,7 +17,7 @@ interface Target {
 
 function getToken(actor: Actor) {
     const tokens = game.scenes?.current?.tokens.filter((d: TokenDocument) => d.actorId === actor.id) ?? [];
-    if ((tokens.length = 1)) return tokens[0].object;
+    if (tokens.length === 1) return tokens[0].object;
     return undefined;
 }
 
