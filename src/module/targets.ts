@@ -1,6 +1,4 @@
 import { convertModifiers } from './util.js';
-import { SYSTEM_ID, SETTING_USE_SIZE_MODIFIER_DIFFERENCE_IN_MELEE } from './constants.ts';
-
 interface Hitlocation {
     where: string;
     dr: string;
@@ -50,7 +48,7 @@ function calculateRange(token1: Token | null | undefined, token2: Token | null |
 function getSizeModifier(source: Token | null | undefined, target: Token | null | undefined): string | undefined {
     if (!source?.actor || !target?.actor) return undefined;
     if (source === target) return undefined;
-    if (!game.settings?.get(SYSTEM_ID, SETTING_USE_SIZE_MODIFIER_DIFFERENCE_IN_MELEE)) return undefined;
+    if (!GURPS.modules.Combat.useSizeModifierDifferenceInMelee) return undefined;
 
     const attackerSM = (foundry.utils.getProperty(source.actor, 'system.traits.sizemod') || 0) as number;
     const targetSM = (foundry.utils.getProperty(target.actor, 'system.traits.sizemod') || 0) as number;
